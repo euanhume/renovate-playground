@@ -1,3 +1,3 @@
-FROM nginx:1.19.0
+FROM nginx:1.31.11
 
 EXPOSE 80
